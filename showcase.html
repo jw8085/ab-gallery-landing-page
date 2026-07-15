@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/page.css">
     <link rel="stylesheet" href="./styles/showcase.css">
     <script src="./scripts/page.js" defer></script>
   </head>
@@ -21,6 +22,7 @@
         <div class="nav-links" aria-label="쇼케이스 섹션">
           <a class="nav-link is-active" href="#buttons" aria-current="location">버튼</a>
           <a class="nav-link is-focused" href="#cards">카드</a>
+          <a class="nav-link" href="#business">상담 UI</a>
           <a class="nav-link" href="#disclosure">디스클로저</a>
         </div>
         <div class="nav-actions">
@@ -35,6 +37,7 @@
           <div class="mobile-panel">
             <a class="nav-link" href="#buttons">버튼</a>
             <a class="nav-link" href="#cards">카드</a>
+            <a class="nav-link" href="#business">상담 UI</a>
             <a class="nav-link" href="#disclosure">디스클로저</a>
           </div>
         </details>
@@ -44,7 +47,7 @@
       <header class="section-header">
         <p class="overline">Primitive showcase</p>
         <h1 class="display-heading"><span class="no-break">기본 상태를</span> <span class="no-break">먼저 확인합니다.</span></h1>
-        <p class="lead">실제 랜딩페이지를 조립하기 전에 버튼, 상태 배지, 컬러 카드, 내비게이션, FAQ의 기본 상태를 확인하는 내부 페이지입니다.</p>
+        <p class="lead">실제 랜딩페이지를 조립하기 전에 버튼, 서비스 카드, 준법 안내, 상담 입력과 FAQ의 기본 상태를 확인하는 내부 페이지입니다.</p>
       </header>
 
       <section id="hero-media" class="showcase-section" aria-labelledby="hero-media-title">
@@ -73,8 +76,8 @@
           <button class="button button-secondary" type="button" disabled>비활성 상태</button>
         </div>
         <div class="showcase-row">
-          <span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span>
-          <span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>근거 확인됨</span>
+          <span class="status-badge"><span class="status-dot" aria-hidden="true"></span>계약 확인 필요</span>
+          <span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>브랜드 전략 반영</span>
         </div>
       </section>
 
@@ -84,13 +87,40 @@
           <h2 id="cards-title" class="display-heading">컬러 카드 리듬</h2>
         </div>
         <div class="feature-grid">
-          <article id="card-pink" class="feature-card card-pink"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>브랜드 이야기</h3><p>소개 자료가 들어갈 자리입니다.</p></div><div class="card-artifact">Pink / primary story</div></article>
-          <article id="card-teal" class="feature-card card-teal"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>핵심 정보</h3><p>검증된 사실만 공개합니다.</p></div><div class="card-artifact">Teal / evidence</div></article>
-          <article id="card-lavender" class="feature-card card-lavender"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>콘텐츠 아카이브</h3><p>작품과 프로그램 자료가 필요합니다.</p></div><div class="card-artifact">Lavender / archive</div></article>
-          <article id="card-peach" class="feature-card card-peach"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>방문 정보</h3><p>주소와 운영시간 근거가 필요합니다.</p></div><div class="card-artifact">Peach / visitor info</div></article>
-          <article id="card-ochre" class="feature-card card-ochre"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>프로그램</h3><p>전시와 행사 원문이 필요합니다.</p></div><div class="card-artifact">Ochre / program</div></article>
-          <article id="card-cream" class="feature-card card-cream"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>확인 필요</span><h3>연락 방법</h3><p>승인된 문의 채널이 필요합니다.</p></div><div class="card-artifact">Cream / contact</div></article>
+          <article id="card-pink" class="feature-card card-pink"><div><span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>주력 서비스</span><h3>아트렌탈</h3><p>작품 선정부터 설치와 정기 교체까지 제공합니다.</p></div><div class="card-artifact">Pink / rental</div></article>
+          <article id="card-teal" class="feature-card card-teal"><div><span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>공간 전략</span><h3>공간 브랜딩</h3><p>공간 목적과 방문 고객에 맞는 작품 구성을 설계합니다.</p></div><div class="card-artifact">Teal / branding</div></article>
+          <article id="card-lavender" class="feature-card card-lavender"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>계약 확인</span><h3>아트플랜</h3><p>장기 소장을 위한 분납형 구매 조건을 검토합니다.</p></div><div class="card-artifact">Lavender / ownership</div></article>
+          <article id="card-peach" class="feature-card card-peach"><div><span class="status-badge"><span class="status-dot" aria-hidden="true"></span>보장 표현 금지</span><h3>소장·활용 관리</h3><p>미술품 소장과 활용을 결합한 맞춤 옵션입니다.</p></div><div class="card-artifact">Peach / management</div></article>
+          <article id="card-ochre" class="feature-card card-ochre"><div><span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>개별 검토</span><h3>전문가 협업 진단</h3><p>계약과 증빙 요건을 전문가와 함께 확인합니다.</p></div><div class="card-artifact">Ochre / review</div></article>
+          <article id="card-cream" class="feature-card card-cream"><div><span class="status-badge is-source-backed"><span class="status-dot" aria-hidden="true"></span>반복 서비스</span><h3>설치·교체·사후관리</h3><p>작품 상태와 다음 공간까지 지속적으로 관리합니다.</p></div><div class="card-artifact">Cream / aftercare</div></article>
         </div>
+      </section>
+
+      <section id="business" class="showcase-section" aria-labelledby="business-title">
+        <div class="section-header">
+          <p class="overline">Compliance & consultation</p>
+          <h2 id="business-title" class="display-heading"><span class="semantic-keep">준법 안내와</span> <span class="semantic-keep">상담 입력</span></h2>
+        </div>
+        <div class="compliance-shell showcase-compliance">
+          <div class="section-header">
+            <p class="overline">Clear boundary</p>
+            <h3 class="display-heading">결과를 <span class="semantic-keep">보장하지 않습니다.</span></h3>
+            <p class="lead">세무 적용과 계약 조건은 고객별 자료와 최신 문서를 기준으로 확인합니다.</p>
+          </div>
+          <ul class="compliance-list">
+            <li><strong>세무 결과</strong><span>비용처리와 절세액을 <span class="semantic-keep">확정하지 않습니다.</span></span></li>
+            <li><strong>계약 조건</strong><span>소유권과 종료 조건을 <span class="semantic-keep">최신 계약서로 확인합니다.</span></span></li>
+          </ul>
+        </div>
+        <form class="consult-form showcase-form" aria-describedby="showcase-form-status">
+          <div class="form-grid">
+            <label><span>사업장 유형</span><select><option>병원·의원</option></select></label>
+            <label><span>지역</span><input type="text" value="서울 강남구"></label>
+          </div>
+          <fieldset><legend>관심 서비스</legend><div class="choice-grid"><label><input type="checkbox" checked><span>작품 렌탈</span></label><label><input type="checkbox"><span>공간 브랜딩</span></label></div></fieldset>
+          <button class="button button-primary" type="button" disabled>공식 상담 채널 연결 후 신청 가능</button>
+          <p id="showcase-form-status" class="form-status">레이블, 선택, 포커스, 비활성 제출 상태를 검증합니다.</p>
+        </form>
       </section>
 
       <section id="disclosure" class="showcase-section" aria-labelledby="disclosure-title">
@@ -100,12 +130,12 @@
         </div>
         <div class="faq-list showcase-faq">
           <details class="faq-item is-hovered">
-            <summary>왜 정보가 ‘확인 필요’로 표시되나요?</summary>
-            <p class="faq-answer">워크스페이스에 회사·서비스·실적을 확인할 원본 자료가 없기 때문입니다.</p>
+            <summary><span>미술품 비용은 모두 <span class="semantic-keep">비용처리가 가능한가요?</span></span></summary>
+            <p class="faq-answer">고객의 사업장 사용 목적, 계약 형태와 증빙에 따라 달라지므로 <span class="semantic-keep">세무 전문가의 개별 검토가 필요합니다.</span></p>
           </details>
           <details class="faq-item is-focused" open>
-            <summary>어떤 파일을 추가하면 되나요?</summary>
-            <p class="faq-answer">회사소개서, 전시 자료, 작품 이미지, 연락처, FAQ, 실적 근거가 포함된 PDF·PPTX·DOCX·XLSX 파일을 추가하면 됩니다.</p>
+            <summary>첫 상담에는 무엇을 준비하면 되나요?</summary>
+            <p class="faq-answer">사업장 유형, 지역, 공간 사진, <span class="semantic-keep">관심 서비스와</span> 예상 일정 정도면 충분합니다.</p>
           </details>
         </div>
       </section>
@@ -113,9 +143,9 @@
       <section class="showcase-section showcase-cta" aria-labelledby="cta-title">
         <div class="section-header is-centered">
           <p class="overline">Centered CTA</p>
-          <h2 id="cta-title" class="display-heading"><span class="no-break">자료가 준비되면,</span> <span class="no-break">사실을 담습니다.</span></h2>
-          <p class="lead">중앙 정렬 헤더와 컬러 표면 위 버튼을 함께 검증합니다.</p>
-          <a class="button button-on-color" href="#cards">필요 자료 확인</a>
+          <h2 id="cta-title" class="display-heading"><span class="semantic-keep">내 공간을 위한 작품,</span> <span class="semantic-keep">진단부터 시작하세요.</span></h2>
+          <p class="lead">중앙 정렬 헤더와 컬러 표면 위 상담 버튼을 함께 검증합니다.</p>
+          <a class="button button-on-color" href="#business">상담 UI 확인</a>
         </div>
       </section>
       <p class="showcase-note">이 페이지는 디자인 시스템 검증용이며 검색 노출 대상이 아닙니다.</p>

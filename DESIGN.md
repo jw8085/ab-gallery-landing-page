@@ -3,13 +3,13 @@
 ## 0. Research Log
 
 - Embedded reference: user-supplied Clay-inspired design-system overview; used as the visual contract for palette, typography, radius, spacing, card rhythm, responsive behavior, and warm cream footer.
-- Content evidence: workspace audit found no source PDF, PPTX, DOCX, XLSX, image, or website copy. Business claims remain `확인 필요`.
+- Content evidence: the user supplied a brand-strategy brief defining AB Gallery's positioning, priority audiences, five service areas, compliant consulting process, differentiators, and primary CTA. This brief is the approved source for the landing-page copy.
 - Generated visual: `assets/hero-clay.png`; selected as the dimensional hero focal object because it preserves the cream canvas, clay texture, asymmetric 7:5 composition, and pink/teal/lavender/peach/ochre story.
-- Direction: warm editorial gallery preview with tactile clay depth. The memorable moment is a sculptural clay exhibition landscape that makes the otherwise transparent content-readiness state feel intentional.
+- Direction: warm business-art consultancy with tactile clay depth. The memorable moment is a sculptural exhibition landscape paired with a concrete promise: diagnose the space first, then connect curation, rental, installation, management, and expert review.
 
 ## 1. Atmosphere & Identity
 
-AB Gallery feels warm, curious, and carefully made. The signature is “a gallery assembled in clay”: generous cream space, rounded display type, saturated editorial cards, and one tactile 3D scene. Until source materials are supplied, the page must be honest rather than speculative; missing business content is presented as a calm, deliberate readiness state instead of invented marketing proof.
+AB Gallery feels warm, exact, and commercially credible. The signature is “business consulting expressed through art”: generous cream space, rounded display type, saturated editorial cards, and one tactile 3D scene. Copy stays concrete about audiences, deliverables, and process while tax, contract, ownership, and return outcomes remain explicitly subject to individual expert and document review.
 
 ## 2. Color
 
@@ -167,6 +167,56 @@ All intent-level spacing derives from 4px.
 - **Motion**: subtle initial fade/translate only; no continuous movement.
 - **Layout**: media frame.
 
+### Audience Signal Strip
+
+- **Structure**: four short audience labels with a one-line need statement.
+- **Variants**: clinic/professional, corporate, hospitality/institution, collector.
+- **Spacing**: `--space-5` and `--space-6` within a soft-cream band.
+- **States**: static; not interactive.
+- **Accessibility**: each label is readable without relying on color.
+- **Motion**: none.
+- **Layout**: four columns collapsing to two and one.
+
+### Service Solution Card
+
+- **Structure**: service number, name, concrete deliverables, and appropriate-use note.
+- **Variants**: pink, teal, lavender, peach, ochre; saturated order is preserved.
+- **Spacing**: `--space-8` with compact bullet rhythm.
+- **States**: static; no decorative hover.
+- **Accessibility**: descriptive headings, sufficient contrast, no guaranteed tax or return claims.
+- **Motion**: none.
+- **Layout**: asymmetric two-column grid with the primary rental card spanning two rows on desktop.
+
+### Consulting Journey
+
+- **Structure**: ordered six-step journey from diagnosis to recurring care.
+- **Variants**: desktop horizontal sequence, tablet/mobile stacked cards.
+- **Spacing**: `--space-6` and `--space-8`.
+- **States**: static.
+- **Accessibility**: semantic ordered list and explicit expert-review boundary.
+- **Motion**: none.
+- **Layout**: three columns desktop, one column mobile.
+
+### Compliance Notice
+
+- **Structure**: heading, plain-language boundary statement, prohibited-claim checklist.
+- **Variants**: lavender surface, inline note in consultation panel.
+- **Spacing**: `--space-8` and `--space-12`.
+- **States**: static.
+- **Accessibility**: meaning is stated in text rather than signaled by warning color alone.
+- **Motion**: none.
+- **Layout**: two-column split collapsing to one.
+
+### Consultation Form Preview
+
+- **Structure**: labeled name, phone, business type, region, service interest, space note, and preferred time fields.
+- **Variants**: enabled fields with a disabled submit action until an approved endpoint and privacy copy exist.
+- **Spacing**: `--space-4` and `--space-6`; controls are at least 44px high.
+- **States**: default, focus-visible, disabled submit.
+- **Accessibility**: explicit labels, fieldset/legend for service interest, plain-language submission status.
+- **Motion**: focus and button state only.
+- **Layout**: two columns desktop, one column mobile.
+
 ## 6. Motion & Interaction
 
 | Type | Token | Duration | Easing | Usage |
@@ -204,12 +254,13 @@ Strategy: mixed tonal-shift plus soft editorial depth.
 
 - **키보드 사용자**: navigates all links, mobile disclosure, and FAQ without a pointer.
 - **저시력 방문자**: zooms to 200%, relies on strong contrast and visible focus.
-- **인지 부하가 높은 방문자**: needs plain language, short sections, explicit `확인 필요` labels, and no fake proof.
+- **인지 부하가 높은 방문자**: needs plain language, short sections, explicit service boundaries, and no guaranteed tax or return claims.
 - **모션 민감 사용자**: receives a stable page with non-essential movement disabled.
 
 ### Accepted Debt
 
 | Item | Location | Why accepted | Owner / Exit |
 |---|---|---|---|
-| Business content is not source-backed | All marketing sections | No source files exist; fabricating copy would violate the brief | User supplies source documents, then replace every `확인 필요` field |
-| Contact action cannot submit | CTA/footer | No email, form endpoint, or privacy text is provided | User supplies approved contact channel and privacy policy |
+| Contact action cannot submit | Consultation form/footer | No approved phone, email, form endpoint, or privacy text was supplied | User supplies an approved contact channel, endpoint, and privacy policy |
+| Product terms require document review | Art Plan and Art Bank copy | Payment term, ownership transfer, early termination, return, and final handling conditions were not supplied | Confirm against the latest contracts before publishing detailed terms |
+| Tax treatment remains case-specific | Expert-review copy | AB Gallery does not make tax determinations and no tax outcome can be guaranteed | Retain the disclaimer and route each case to the customer's tax professional |

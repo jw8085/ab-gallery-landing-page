@@ -55,6 +55,18 @@
   max-width: 800px;
 }
 
+.showcase-compliance .display-heading {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+}
+
+#business-title {
+  font-size: var(--type-display-md);
+}
+
+.showcase-form {
+  max-width: 880px;
+}
+
 .showcase-hero {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(min(360px, 100%), 5fr);
@@ -86,5 +98,9 @@
 @media (max-width: 767px) {
   .showcase-hero {
     grid-template-columns: 1fr;
+  }
+
+  .showcase-cta .display-heading {
+    font-size: 1.75rem;
   }
 }
